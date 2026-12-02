@@ -30,7 +30,7 @@
 | 原始目录 | `Python/29invoice` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonInvoiceTextRecognition`](https://github.com/YuZhangWang/PythonInvoiceTextRecognition) |
-| 配套博客 | [invoice](https://yuzhang.wang/project-python-invoice/) |
+| 配套博客 | [invoice](https://yuzhang.wang/304-python-invoice/) |
 
 ## 目录结构
 
@@ -162,7 +162,7 @@ generate_input_vector(std::string func)
 
 ## 相关文章
 
-- 博客文章：[invoice](https://yuzhang.wang/project-python-invoice/)
+- 博客文章：[invoice](https://yuzhang.wang/304-python-invoice/)
 - GitHub 仓库：[PythonInvoiceTextRecognition](https://github.com/YuZhangWang/PythonInvoiceTextRecognition)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
